@@ -1,12 +1,12 @@
 <?php
 /**
- * Copyright © Pixl Mods. All rights reserved.
+ * Copyright © Voltz Projects. All rights reserved.
  * See COPYING.txt for license details.
  */
 
 declare(strict_types=1);
 
-namespace PixlMods\Popup\Test\Unit\Block\Frontend;
+namespace VoltzProjects\Popup\Test\Unit\Block\Frontend;
 
 use Magento\Cms\Model\Template\FilterProvider;
 use Magento\Customer\Model\Session as CustomerSession;
@@ -20,11 +20,11 @@ use Magento\Store\Api\Data\StoreInterface;
 use Magento\Store\Model\StoreManagerInterface;
 use PHPUnit\Framework\MockObject\MockObject;
 use PHPUnit\Framework\TestCase;
-use PixlMods\Popup\Block\Frontend\Popup;
-use PixlMods\Popup\Model\Config;
-use PixlMods\Popup\Model\ResourceModel\Popup\Collection;
-use PixlMods\Popup\Model\ResourceModel\Popup\CollectionFactory;
-use PixlMods\Popup\Model\Source\FrontendPages;
+use VoltzProjects\Popup\Block\Frontend\Popup;
+use VoltzProjects\Popup\Model\Config;
+use VoltzProjects\Popup\Model\ResourceModel\Popup\Collection;
+use VoltzProjects\Popup\Model\ResourceModel\Popup\CollectionFactory;
+use VoltzProjects\Popup\Model\Source\FrontendPages;
 
 class PopupTest extends TestCase
 {

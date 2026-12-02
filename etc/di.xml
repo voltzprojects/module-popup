@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <!--
 /**
- * Copyright © Pixl Mods. All rights reserved.
+ * Copyright © Voltz Projects. All rights reserved.
  * See COPYING.txt for license details.
  */
 -->
@@ -9,8 +9,8 @@
     <type name="Magento\Framework\View\Element\UiComponent\DataProvider\CollectionFactory">
         <arguments>
             <argument name="collections" xsi:type="array">
-                <item name="pixlmods_popup_listing_data_source" xsi:type="string">PixlMods\Popup\Model\ResourceModel\Popup\Collection</item>
-                <item name="pixlmods_report_listing_data_source" xsi:type="string">PixlMods\Popup\Model\ResourceModel\Popup\Report\Collection</item>
+                <item name="voltzprojects_popup_listing_data_source" xsi:type="string">VoltzProjects\Popup\Model\ResourceModel\Popup\Collection</item>
+                <item name="voltzprojects_report_listing_data_source" xsi:type="string">VoltzProjects\Popup\Model\ResourceModel\Popup\Report\Collection</item>
             </argument>
         </arguments>
     </type>

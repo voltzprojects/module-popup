@@ -4,18 +4,64 @@
 & when (@media-common = true) {
     body {
         &._has-modal {
-            .pixlmods-popup {
+            .voltzprojects-popup-modal {
                 left: 0;
                 right: 0;
 
                 .modal-inner-wrap {
+                    border-radius: 6px;
+                    box-shadow: 0 10px 40px rgba(0, 0, 0, .25);
+                    overflow: hidden;
+                    padding: 0;
+                }
+
+                .modal-header {
+                    border-bottom: none;
+                    padding: 0;
+                    position: relative;
+
+                    .action-close {
+                        background: rgba(0, 0, 0, .5);
+                        border-radius: 50%;
+                        height: 32px;
+                        width: 32px;
+                        top: 12px;
+                        right: 12px;
+                        z-index: 1;
+
+                        &:before {
+                            color: #fff;
+                            font-size: 22px;
+                            line-height: 32px;
+                        }
+
+                        &:hover:before {
+                            color: #fff;
+                        }
+                    }
+                }
+
+                .modal-content {
+                    padding: 30px;
+                }
+
+                .voltzprojects-popup-modal-content {
+                    text-align: center;
+
                     h2 {
                         margin-top: 0;
+                        font-size: 24px;
                     }
 
                     p {
                         font-size: 16px;
                         color: #333;
+                        line-height: 1.5;
+                    }
+
+                    img {
+                        max-width: 100%;
+                        height: auto;
                     }
                 }
             }
@@ -29,7 +75,7 @@
 .media-width(@extremum, @break) when (@extremum = 'min') and (@break = @screen__m) {
     body {
         &._has-modal {
-            .pixlmods-popup {
+            .voltzprojects-popup-modal {
                 display: flex;
                 align-items: center;
                 justify-content: center;

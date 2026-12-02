@@ -1,12 +1,12 @@
 <?xml version="1.0"?>
 <!--
 /**
- * Copyright © Pixl Mods. All rights reserved.
+ * Copyright © Voltz Projects. All rights reserved.
  * See COPYING.txt for license details.
  */
 -->
 <schema xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework/Setup/Declaration/Schema/etc/db_schema.xsd">
-    <table name="pixlmods_popup" resource="default" engine="innodb" comment="PixlMods Popup Table">
+    <table name="voltzprojects_popup" resource="default" engine="innodb" comment="VoltzProjects Popup Table">
         <column name="entity_id" xsi:type="int" unsigned="true" nullable="false" identity="true" comment="Popup ID"/>
         <column name="title" xsi:type="varchar" length="255" nullable="false" comment="Title"/>
         <column name="content" xsi:type="text" nullable="false" comment="Content"/>
@@ -29,7 +29,7 @@
         </constraint>
     </table>
 
-    <table name="pixlmods_popup_event" resource="default" engine="innodb" comment="Popup Event Log">
+    <table name="voltzprojects_popup_event" resource="default" engine="innodb" comment="Popup Event Log">
         <column xsi:type="int" name="event_id" unsigned="true" nullable="false" identity="true" comment="Event ID"/>
         <column xsi:type="int" name="popup_id" unsigned="true" nullable="false" comment="Popup ID"/>
         <column xsi:type="varchar" name="event_type" length="32" nullable="false" comment="Event Type (view|close|conversion)"/>
@@ -43,17 +43,17 @@
             <column name="event_id"/>
         </constraint>
 
-        <constraint xsi:type="foreign" referenceId="PIXLMODS_POPUP_EVENT_POPUP_ID_PIXLMODS_POPUP_ENTITY_ID"
-            table="pixlmods_popup_event" column="popup_id"
-            referenceTable="pixlmods_popup" referenceColumn="entity_id"
+        <constraint xsi:type="foreign" referenceId="VOLTZPROJECTS_POPUP_EVENT_POPUP_ID_VOLTZPROJECTS_POPUP_ENTITY_ID"
+            table="voltzprojects_popup_event" column="popup_id"
+            referenceTable="voltzprojects_popup" referenceColumn="entity_id"
             onDelete="CASCADE"/>
 
-        <index referenceId="PIXLMODS_POPUP_EVENT_POPUP_ID_EVENT_TYPE" indexType="btree">
+        <index referenceId="VOLTZPROJECTS_POPUP_EVENT_POPUP_ID_EVENT_TYPE" indexType="btree">
             <column name="popup_id"/>
             <column name="event_type"/>
         </index>
 
-        <index referenceId="PIXLMODS_POPUP_EVENT_CREATED_AT" indexType="btree">
+        <index referenceId="VOLTZPROJECTS_POPUP_EVENT_CREATED_AT" indexType="btree">
             <column name="created_at"/>
         </index>
     </table>

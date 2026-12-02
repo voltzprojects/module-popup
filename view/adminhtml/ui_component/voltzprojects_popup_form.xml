@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <!--
 /**
- * Copyright © Pixl Mods. All rights reserved.
+ * Copyright © Voltz Projects. All rights reserved.
  * See COPYING.txt for license details.
  */
 -->
@@ -9,10 +9,10 @@
     <argument name="data" xsi:type="array">
         <item name="js_config" xsi:type="array">
             <item name="provider" xsi:type="string">
-                pixlmods_popup_form.pixlmods_popup_form_data_source
+                voltzprojects_popup_form.voltzprojects_popup_form_data_source
             </item>
             <item name="component" xsi:type="string">
-                PixlMods_Popup/js/form/form
+                VoltzProjects_Popup/js/form/form
             </item>
         </item>
         <item name="template" xsi:type="string">
@@ -22,19 +22,19 @@
 
     <settings>
         <buttons>
-            <button name="back" class="PixlMods\Popup\Block\Adminhtml\Edit\BackButton"/>
-            <button name="delete" class="PixlMods\Popup\Block\Adminhtml\Edit\DeleteButton"/>
-            <button name="save_and_continue" class="PixlMods\Popup\Block\Adminhtml\Edit\SaveAndContinueButton"/>
-            <button name="save" class="PixlMods\Popup\Block\Adminhtml\Edit\SaveButton"/>
+            <button name="back" class="VoltzProjects\Popup\Block\Adminhtml\Edit\BackButton"/>
+            <button name="delete" class="VoltzProjects\Popup\Block\Adminhtml\Edit\DeleteButton"/>
+            <button name="save_and_continue" class="VoltzProjects\Popup\Block\Adminhtml\Edit\SaveAndContinueButton"/>
+            <button name="save" class="VoltzProjects\Popup\Block\Adminhtml\Edit\SaveButton"/>
         </buttons>
-        <namespace>pixlmods_popup_form</namespace>
+        <namespace>voltzprojects_popup_form</namespace>
         <dataScope>data</dataScope>
         <deps>
-            <dep>pixlmods_popup_form.pixlmods_popup_form_data_source</dep>
+            <dep>voltzprojects_popup_form.voltzprojects_popup_form_data_source</dep>
         </deps>
     </settings>
 
-    <dataSource name="pixlmods_popup_form_data_source">
+    <dataSource name="voltzprojects_popup_form_data_source">
         <argument name="data" xsi:type="array">
             <item name="js_config" xsi:type="array">
                 <item name="component" xsi:type="string">
@@ -45,7 +45,7 @@
         <settings>
             <submitUrl path="*/*/save"/>
         </settings>
-        <dataProvider class="PixlMods\Popup\Ui\DataProvider\Form\DataProvider" name="pixlmods_popup_form_data_source">
+        <dataProvider class="VoltzProjects\Popup\Ui\DataProvider\Form\DataProvider" name="voltzprojects_popup_form_data_source">
             <settings>
                 <requestFieldName>entity_id</requestFieldName>
                 <primaryFieldName>entity_id</primaryFieldName>
@@ -110,7 +110,7 @@
             <formElements>
                 <select>
                     <settings>
-                        <options class="PixlMods\Popup\Model\Source\Status"/>
+                        <options class="VoltzProjects\Popup\Model\Source\Status"/>
                     </settings>
                 </select>
             </formElements>
@@ -161,7 +161,7 @@
             <formElements>
                 <select>
                     <settings>
-                        <options class="PixlMods\Popup\Model\Source\TriggerType"/>
+                        <options class="VoltzProjects\Popup\Model\Source\TriggerType"/>
                     </settings>
                 </select>
             </formElements>
@@ -189,7 +189,7 @@
             <formElements>
                 <select>
                     <settings>
-                        <options class="PixlMods\Popup\Model\Source\Frequency"/>
+                        <options class="VoltzProjects\Popup\Model\Source\Frequency"/>
                     </settings>
                 </select>
             </formElements>
@@ -238,7 +238,7 @@
             <formElements>
                 <multiselect>
                     <settings>
-                        <options class="PixlMods\Popup\Model\Source\FrontendPages"/>
+                        <options class="VoltzProjects\Popup\Model\Source\FrontendPages"/>
                     </settings>
                 </multiselect>
             </formElements>
@@ -253,7 +253,7 @@
             <formElements>
                 <multiselect>
                     <settings>
-                        <options class="PixlMods\Popup\Model\Source\CustomerGroups"/>
+                        <options class="VoltzProjects\Popup\Model\Source\CustomerGroups"/>
                     </settings>
                 </multiselect>
             </formElements>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
 /**
- * Copyright © Pixl Mods. All rights reserved.
+ * Copyright © Voltz Projects. All rights reserved.
  * See COPYING.txt for license details.
  *
  * Run from this directory with the project's PHPUnit binary, e.g.:
@@ -13,7 +13,7 @@
          bootstrap="./Test/Unit/bootstrap.php"
          colors="true">
     <testsuites>
-        <testsuite name="PixlMods_Popup Unit Tests">
+        <testsuite name="VoltzProjects_Popup Unit Tests">
             <directory>./Test/Unit</directory>
         </testsuite>
     </testsuites>

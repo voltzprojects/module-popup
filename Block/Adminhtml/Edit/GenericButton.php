@@ -1,17 +1,17 @@
 <?php
 /**
- * Copyright © Pixl Mods. All rights reserved.
+ * Copyright © Voltz Projects. All rights reserved.
  * See COPYING.txt for license details.
  */
 
 declare(strict_types=1);
 
-namespace PixlMods\Popup\Block\Adminhtml\Edit;
+namespace VoltzProjects\Popup\Block\Adminhtml\Edit;
 
 use Magento\Framework\App\RequestInterface;
 use Magento\Framework\UrlInterface;
-use PixlMods\Popup\Model\PopupFactory;
-use PixlMods\Popup\Model\ResourceModel\Popup as PopupResource;
+use VoltzProjects\Popup\Model\PopupFactory;
+use VoltzProjects\Popup\Model\ResourceModel\Popup as PopupResource;
 
 class GenericButton
 {

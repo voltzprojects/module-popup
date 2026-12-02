@@ -1,25 +1,25 @@
 <?php
 /**
- * Copyright © Pixl Mods. All rights reserved.
+ * Copyright © Voltz Projects. All rights reserved.
  * See COPYING.txt for license details.
  */
 
 declare(strict_types=1);
 
-namespace PixlMods\Popup\Controller\Adminhtml\Popup;
+namespace VoltzProjects\Popup\Controller\Adminhtml\Popup;
 
 use Magento\Backend\App\Action;
 use Magento\Backend\App\Action\Context;
 use Magento\Framework\App\Action\HttpPostActionInterface;
-use PixlMods\Popup\Model\PopupFactory;
-use PixlMods\Popup\Model\Source\Frequency;
-use PixlMods\Popup\Model\Source\FrontendPages;
-use PixlMods\Popup\Model\Source\TriggerType;
+use VoltzProjects\Popup\Model\PopupFactory;
+use VoltzProjects\Popup\Model\Source\Frequency;
+use VoltzProjects\Popup\Model\Source\FrontendPages;
+use VoltzProjects\Popup\Model\Source\TriggerType;
 use Psr\Log\LoggerInterface;
 
 class Save extends Action implements HttpPostActionInterface
 {
-    const ADMIN_RESOURCE = 'PixlMods_Popup::popup';
+    const ADMIN_RESOURCE = 'VoltzProjects_Popup::popup';
 
     public function __construct(
         Context $context,

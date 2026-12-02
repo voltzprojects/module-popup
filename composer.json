@@ -1,11 +1,11 @@
 {
-    "name": "pixlmods/module-popup",
+    "name": "voltzprojects/module-popup",
     "description": "Magento 2 module for configurable frontend popups with display rules (page, store, customer group, date, trigger, frequency) and engagement reporting.",
     "license": "proprietary",
     "version": "1.0.0",
     "type": "magento2-module",
     "keywords": [
-        "pixlmods",
+        "voltzprojects",
         "magento2",
         "Popup",
         "Marketing",
@@ -13,11 +13,11 @@
     ],
     "authors": [
         {
-            "name": "Pixl Mods",
-            "email": "dev@pixlmods.com"
+            "name": "Voltz Projects",
+            "email": "dev@voltzprojects.com"
         }
     ],
-    "homepage": "https://github.com/pixlmods/module-popup",
+    "homepage": "https://github.com/voltzprojects/module-popup",
     "require": {
         "php": "~8.1.0||~8.2.0||~8.3.0",
         "magento/framework": "*",
@@ -31,7 +31,7 @@
     "minimum-stability": "stable",
     "autoload": {
         "psr-4": {
-            "PixlMods\\Popup\\": ""
+            "VoltzProjects\\Popup\\": ""
         },
         "files": [
             "registration.php"

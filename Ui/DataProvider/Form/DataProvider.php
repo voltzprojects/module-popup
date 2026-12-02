@@ -1,15 +1,15 @@
 <?php
 /**
- * Copyright © Pixl Mods. All rights reserved.
+ * Copyright © Voltz Projects. All rights reserved.
  * See COPYING.txt for license details.
  */
 
 declare(strict_types=1);
 
-namespace PixlMods\Popup\Ui\DataProvider\Form;
+namespace VoltzProjects\Popup\Ui\DataProvider\Form;
 
 use Magento\Ui\DataProvider\AbstractDataProvider;
-use PixlMods\Popup\Model\ResourceModel\Popup\CollectionFactory;
+use VoltzProjects\Popup\Model\ResourceModel\Popup\CollectionFactory;
 
 class DataProvider extends AbstractDataProvider
 {

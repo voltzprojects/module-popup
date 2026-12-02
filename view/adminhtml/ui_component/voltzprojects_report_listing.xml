@@ -1,34 +1,34 @@
 <?xml version="1.0"?>
 <!--
 /**
- * Copyright © Pixl Mods. All rights reserved.
+ * Copyright © Voltz Projects. All rights reserved.
  * See COPYING.txt for license details.
  */
 -->
 <listing xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Ui:etc/ui_configuration.xsd">
     <argument name="data" xsi:type="array">
         <item name="js_config" xsi:type="array">
-            <item name="provider" xsi:type="string">pixlmods_report_listing.pixlmods_report_listing_data_source</item>
-            <item name="deps" xsi:type="string">pixlmods_report_listing.pixlmods_report_listing_data_source</item>
+            <item name="provider" xsi:type="string">voltzprojects_report_listing.voltzprojects_report_listing_data_source</item>
+            <item name="deps" xsi:type="string">voltzprojects_report_listing.voltzprojects_report_listing_data_source</item>
         </item>
     </argument>
 
     <settings>
-        <spinner>pixlmods_report_columns</spinner>
+        <spinner>voltzprojects_report_columns</spinner>
         <deps>
-            <dep>pixlmods_report_listing.pixlmods_report_listing_data_source</dep>
+            <dep>voltzprojects_report_listing.voltzprojects_report_listing_data_source</dep>
         </deps>
     </settings>
 
-    <dataSource name="pixlmods_report_listing_data_source" component="Magento_Ui/js/grid/provider">
+    <dataSource name="voltzprojects_report_listing_data_source" component="Magento_Ui/js/grid/provider">
         <settings>
             <storageConfig>
                 <param name="indexField" xsi:type="string">entity_id</param>
             </storageConfig>
             <updateUrl path="mui/index/render"/>
         </settings>
-        <aclResource>PixlMods_Popup::popup</aclResource>
-        <dataProvider class="PixlMods\Popup\Ui\Component\Report\DataProvider" name="pixlmods_report_listing_data_source">
+        <aclResource>VoltzProjects_Popup::popup</aclResource>
+        <dataProvider class="VoltzProjects\Popup\Ui\Component\Report\DataProvider" name="voltzprojects_report_listing_data_source">
             <settings>
                 <primaryFieldName>entity_id</primaryFieldName>
                 <requestFieldName>entity_id</requestFieldName>
@@ -43,7 +43,7 @@
         <paging name="listing_paging"/>
     </listingToolbar>
 
-    <columns name="pixlmods_report_columns">
+    <columns name="voltzprojects_report_columns">
         <selectionsColumn name="ids">
             <settings>
                 <indexField>entity_id</indexField>

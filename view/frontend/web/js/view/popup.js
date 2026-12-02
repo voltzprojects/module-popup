@@ -1,29 +1,30 @@
 /**
- * Copyright © Pixl Mods. All rights reserved.
+ * Copyright © Voltz Projects. All rights reserved.
  * See COPYING.txt for license details.
  */
 define([
     'jquery',
     'jquery/ui',
     'Magento_Ui/js/modal/modal',
-    'PixlMods_Popup/js/actions/send-event'
+    'VoltzProjects_Popup/js/actions/send-event'
 ], function ($, ui, modal, sendEvent) {
     'use strict';
 
-    $.widget('mage.pixlmodsPopup', {
+    $.widget('mage.voltzprojectsPopup', {
         options: {
             popups: [],
             trackEvents: true,
             eventUrl: '',
             dayCookieLifetime: 1,
-            cookiePrefix: 'pixlmods_popup_',
-            sessionPrefix: 'pixlmods_popup_session_',
+            cookiePrefix: 'voltzprojects_popup_',
+            sessionPrefix: 'voltzprojects_popup_session_',
             modalOptions: {
-                modalClass: 'pixlmods-popup-modal',
+                modalClass: 'voltzprojects-popup-modal',
                 type: 'popup',
                 responsive: true,
                 innerScroll: true,
-                clickableOverlay: true
+                clickableOverlay: true,
+                buttons: []
             }
         },
 
@@ -225,7 +226,7 @@ define([
             this._shown = true;
             this._sendEvent(popup, 'view');
 
-            $content = $('<div>', { 'class': 'pixlmods-popup-modal-content' })
+            $content = $('<div>', { 'class': 'voltzprojects-popup-modal-content' })
                 .html(this._decodeContent(popup.content));
 
             // Any link/button clicked inside the popup's own content counts as a conversion
@@ -385,6 +386,6 @@ define([
     // Standard Magento x-magento-init entry point: applies the widget
     // to the resolved element with the config passed in the layout/template.
     return function (config, element) {
-        $(element).pixlmodsPopup(config);
+        $(element).voltzprojectsPopup(config);
     };
 });

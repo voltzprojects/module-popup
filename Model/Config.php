@@ -1,21 +1,21 @@
 <?php
 /**
- * Copyright © Pixl Mods. All rights reserved.
+ * Copyright © Voltz Projects. All rights reserved.
  * See COPYING.txt for license details.
  */
 
 declare(strict_types=1);
 
-namespace PixlMods\Popup\Model;
+namespace VoltzProjects\Popup\Model;
 
 use Magento\Framework\App\Config\ScopeConfigInterface;
 use Magento\Store\Model\ScopeInterface;
 
 class Config
 {
-    private const XML_PATH_ACTIVE = 'pixlmods_popup/general/active';
-    private const XML_PATH_TRACKING_ENABLED = 'pixlmods_popup/tracking/enabled';
-    private const XML_PATH_DAY_FREQUENCY_DAYS = 'pixlmods_popup/tracking/day_frequency_days';
+    private const XML_PATH_ACTIVE = 'voltzprojects_popup/general/active';
+    private const XML_PATH_TRACKING_ENABLED = 'voltzprojects_popup/tracking/enabled';
+    private const XML_PATH_DAY_FREQUENCY_DAYS = 'voltzprojects_popup/tracking/day_frequency_days';
 
     public function __construct(
         private readonly ScopeConfigInterface $scopeConfig

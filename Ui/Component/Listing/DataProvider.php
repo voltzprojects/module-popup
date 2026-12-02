@@ -1,12 +1,12 @@
 <?php
 /**
- * Copyright © Pixl Mods. All rights reserved.
+ * Copyright © Voltz Projects. All rights reserved.
  * See COPYING.txt for license details.
  */
 
 declare(strict_types=1);
 
-namespace PixlMods\Popup\Ui\Component\Listing;
+namespace VoltzProjects\Popup\Ui\Component\Listing;
 
 use Magento\Framework\Api\FilterBuilder;
 use Magento\Framework\Api\Search\ReportingInterface;
@@ -14,7 +14,7 @@ use Magento\Framework\Api\Search\SearchCriteriaBuilder;
 use Magento\Framework\Api\SearchCriteria\CollectionProcessorInterface;
 use Magento\Framework\App\RequestInterface;
 use Magento\Framework\View\Element\UiComponent\DataProvider\DataProvider as MageDataProvider;
-use PixlMods\Popup\Model\ResourceModel\Popup\CollectionFactory;
+use VoltzProjects\Popup\Model\ResourceModel\Popup\CollectionFactory;
 
 class DataProvider extends MageDataProvider
 {

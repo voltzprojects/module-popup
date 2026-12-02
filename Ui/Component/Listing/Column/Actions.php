@@ -1,12 +1,12 @@
 <?php
 /**
- * Copyright © Pixl Mods. All rights reserved.
+ * Copyright © Voltz Projects. All rights reserved.
  * See COPYING.txt for license details.
  */
 
 declare(strict_types=1);
 
-namespace PixlMods\Popup\Ui\Component\Listing\Column;
+namespace VoltzProjects\Popup\Ui\Component\Listing\Column;
 
 use Magento\Framework\UrlInterface;
 use Magento\Framework\View\Element\UiComponent\ContextInterface;
@@ -15,8 +15,8 @@ use Magento\Ui\Component\Listing\Columns\Column;
 
 class Actions extends Column
 {
-    const POPUP_PATH_EDIT = 'pixlmods/popup/edit';
-    const POPUP_PATH_DELETE = 'pixlmods/popup/delete';
+    const POPUP_PATH_EDIT = 'voltzprojects/popup/edit';
+    const POPUP_PATH_DELETE = 'voltzprojects/popup/delete';
 
     public function __construct(
         ContextInterface $context,

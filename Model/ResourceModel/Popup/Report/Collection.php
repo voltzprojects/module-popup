@@ -1,16 +1,16 @@
 <?php
 /**
- * Copyright © Pixl Mods. All rights reserved.
+ * Copyright © Voltz Projects. All rights reserved.
  * See COPYING.txt for license details.
  */
 
 declare(strict_types=1);
 
-namespace PixlMods\Popup\Model\ResourceModel\Popup\Report;
+namespace VoltzProjects\Popup\Model\ResourceModel\Popup\Report;
 
 use Magento\Framework\Model\ResourceModel\Db\Collection\AbstractCollection;
-use PixlMods\Popup\Model\Popup as Model;
-use PixlMods\Popup\Model\ResourceModel\Popup as ResourceModel;
+use VoltzProjects\Popup\Model\Popup as Model;
+use VoltzProjects\Popup\Model\ResourceModel\Popup as ResourceModel;
 
 class Collection extends AbstractCollection
 {
@@ -33,7 +33,7 @@ class Collection extends AbstractCollection
 
         $this->getSelect()
             ->joinLeft(
-                ['pe' => $this->getTable('pixlmods_popup_event')],
+                ['pe' => $this->getTable('voltzprojects_popup_event')],
                 'main_table.entity_id = pe.popup_id',
                 []
             )

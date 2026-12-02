@@ -1,18 +1,18 @@
 <?php
 /**
- * Copyright © Pixl Mods. All rights reserved.
+ * Copyright © Voltz Projects. All rights reserved.
  * See COPYING.txt for license details.
  */
 
 declare(strict_types=1);
 
-namespace PixlMods\Popup\Test\Unit\Model;
+namespace VoltzProjects\Popup\Test\Unit\Model;
 
 use Magento\Framework\App\Config\ScopeConfigInterface;
 use Magento\Store\Model\ScopeInterface;
 use PHPUnit\Framework\MockObject\MockObject;
 use PHPUnit\Framework\TestCase;
-use PixlMods\Popup\Model\Config;
+use VoltzProjects\Popup\Model\Config;
 
 class ConfigTest extends TestCase
 {
@@ -33,7 +33,7 @@ class ConfigTest extends TestCase
     {
         $this->scopeConfigMock->expects($this->once())
             ->method('isSetFlag')
-            ->with('pixlmods_popup/general/active', ScopeInterface::SCOPE_STORE, 5)
+            ->with('voltzprojects_popup/general/active', ScopeInterface::SCOPE_STORE, 5)
             ->willReturn(true);
 
         $this->assertTrue($this->config->isActive(5));
@@ -50,7 +50,7 @@ class ConfigTest extends TestCase
     {
         $this->scopeConfigMock->expects($this->once())
             ->method('isSetFlag')
-            ->with('pixlmods_popup/tracking/enabled', ScopeInterface::SCOPE_STORE, null)
+            ->with('voltzprojects_popup/tracking/enabled', ScopeInterface::SCOPE_STORE, null)
             ->willReturn(true);
 
         $this->assertTrue($this->config->isTrackingEnabled());
@@ -62,7 +62,7 @@ class ConfigTest extends TestCase
     public function testGetDayFrequencyLifetimeFallsBackToOneDayWhenMisconfigured($configuredValue, int $expected): void
     {
         $this->scopeConfigMock->method('getValue')
-            ->with('pixlmods_popup/tracking/day_frequency_days', ScopeInterface::SCOPE_STORE, null)
+            ->with('voltzprojects_popup/tracking/day_frequency_days', ScopeInterface::SCOPE_STORE, null)
             ->willReturn($configuredValue);
 
         $this->assertSame($expected, $this->config->getDayFrequencyLifetime());

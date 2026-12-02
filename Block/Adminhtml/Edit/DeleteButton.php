@@ -1,16 +1,16 @@
 <?php
 /**
- * Copyright © Pixl Mods. All rights reserved.
+ * Copyright © Voltz Projects. All rights reserved.
  * See COPYING.txt for license details.
  */
 
 declare(strict_types=1);
 
-namespace PixlMods\Popup\Block\Adminhtml\Edit;
+namespace VoltzProjects\Popup\Block\Adminhtml\Edit;
 
 use Magento\Framework\View\Element\UiComponent\Control\ButtonProviderInterface;
-use PixlMods\Popup\Ui\Component\Listing\Column\Actions;
-use PixlMods\Popup\Block\Adminhtml\Edit\GenericButton;
+use VoltzProjects\Popup\Ui\Component\Listing\Column\Actions;
+use VoltzProjects\Popup\Block\Adminhtml\Edit\GenericButton;
 
 class DeleteButton extends GenericButton implements ButtonProviderInterface
 {
@@ -31,7 +31,7 @@ class DeleteButton extends GenericButton implements ButtonProviderInterface
                         'Magento_Ui/js/form/button-adapter' => [
                             'actions' => [
                                 [
-                                    'targetName' => 'pixlmods_popup_form.pixlmods_popup_form',
+                                    'targetName' => 'voltzprojects_popup_form.voltzprojects_popup_form',
                                     'actionName' => 'deletePopup',
                                     'params' => [
                                         $this->getDeleteUrl(),

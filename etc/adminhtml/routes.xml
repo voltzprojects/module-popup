@@ -1,14 +1,14 @@
 <?xml version="1.0"?>
 <!--
 /**
-* Copyright © Pixl Mods. All rights reserved.
+* Copyright © Voltz Projects. All rights reserved.
 * See COPYING.txt for license details.
 */
 -->
 <config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:App/etc/routes.xsd">
     <router id="admin">
-        <route id="pixlmods" frontName="pixlmods">
-            <module name="Pixlmods_Popup"/>
+        <route id="voltzprojects" frontName="voltzprojects">
+            <module name="VoltzProjects_Popup"/>
         </route>
     </router>
 </config>

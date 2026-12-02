@@ -1,22 +1,22 @@
 <?php
 /**
- * Copyright © Pixl Mods. All rights reserved.
+ * Copyright © Voltz Projects. All rights reserved.
  * See COPYING.txt for license details.
  */
 
 declare(strict_types=1);
 
-namespace PixlMods\Popup\Controller\Adminhtml\Popup;
+namespace VoltzProjects\Popup\Controller\Adminhtml\Popup;
 
 use Magento\Backend\App\Action;
 use Magento\Backend\App\Action\Context;
 use Magento\Framework\View\Result\PageFactory;
 use Magento\Framework\Registry;
-use PixlMods\Popup\Model\PopupFactory;
+use VoltzProjects\Popup\Model\PopupFactory;
 
 class Edit extends Action
 {
-    const ADMIN_RESOURCE = 'PixlMods_Popup::popup';
+    const ADMIN_RESOURCE = 'VoltzProjects_Popup::popup';
 
     public function __construct(
         Context $context,
@@ -42,7 +42,7 @@ class Edit extends Action
             return $this->_redirect('*/*/');
         }
 
-        $this->coreRegistry->register('pixlmods_popup', $popup);
+        $this->coreRegistry->register('voltzprojects_popup', $popup);
 
         $resultPage = $this->resultPageFactory->create();
         $resultPage->getConfig()->getTitle()->prepend(

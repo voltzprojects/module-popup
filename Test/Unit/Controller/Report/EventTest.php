@@ -1,12 +1,12 @@
 <?php
 /**
- * Copyright © Pixl Mods. All rights reserved.
+ * Copyright © Voltz Projects. All rights reserved.
  * See COPYING.txt for license details.
  */
 
 declare(strict_types=1);
 
-namespace PixlMods\Popup\Test\Unit\Controller\Report;
+namespace VoltzProjects\Popup\Test\Unit\Controller\Report;
 
 use Magento\Customer\Model\Session as CustomerSession;
 use Magento\Customer\Model\SessionFactory as CustomerSessionFactory;
@@ -21,8 +21,8 @@ use Magento\Store\Api\Data\StoreInterface;
 use Magento\Store\Model\StoreManagerInterface;
 use PHPUnit\Framework\MockObject\MockObject;
 use PHPUnit\Framework\TestCase;
-use PixlMods\Popup\Controller\Report\Event;
-use PixlMods\Popup\Model\Config;
+use VoltzProjects\Popup\Controller\Report\Event;
+use VoltzProjects\Popup\Model\Config;
 use Psr\Log\LoggerInterface;
 
 class EventTest extends TestCase
@@ -134,7 +134,7 @@ class EventTest extends TestCase
         $this->connectionMock->expects($this->once())
             ->method('insert')
             ->with(
-                'pixlmods_popup_event',
+                'voltzprojects_popup_event',
                 $this->callback(function (array $data) {
                     return $data['popup_id'] === 5
                         && $data['event_type'] === 'view'

@@ -1,4 +1,4 @@
-# PixlMods_Popup
+# VoltzProjects_Popup
 
 Módulo Magento 2 para criar e gerenciar popups configuráveis no frontend, com regras de exibição (página, loja, grupo de clientes, data, gatilho, frequência) e relatório de engajamento (views, fechamentos, conversões).
 
@@ -11,7 +11,7 @@ Módulo Magento 2 para criar e gerenciar popups configuráveis no frontend, com 
 ## Instalação
 
 ```bash
-bin/magento module:enable PixlMods_Popup
+bin/magento module:enable VoltzProjects_Popup
 bin/magento setup:upgrade
 bin/magento setup:di:compile
 bin/magento cache:flush
@@ -21,7 +21,7 @@ bin/magento cache:flush
 
 ### Admin
 
-**Marketing > Popup > Popup Settings** (`pixlmods/popup/index`): CRUD dos popups.
+**Marketing > Popup > Popup Settings** (`voltzprojects/popup/index`): CRUD dos popups.
 
 Campos principais:
 
@@ -40,43 +40,43 @@ Campos principais:
 | Frequency | Regra de repetição por visitante: Always, Once per Session, Once per Day, Never Show Again After Closing |
 | Priority | Em caso de múltiplos popups elegíveis na mesma página, o de menor número é exibido primeiro (só um popup aparece por carregamento de página) |
 
-**Marketing > Popup > Popup Reports** (`pixlmods/report/index`): grid somente leitura com Views, Closes, Conversions e Conversion Rate por popup.
+**Marketing > Popup > Popup Reports** (`voltzprojects/report/index`): grid somente leitura com Views, Closes, Conversions e Conversion Rate por popup.
 
 Conversão é contada quando o visitante clica em qualquer link/botão dentro do conteúdo do popup.
 
 ### Frontend
 
-O bloco `PixlMods\Popup\Block\Frontend\Popup` é injetado no container `content` de todas as páginas (`view/frontend/layout/default.xml`) e filtra, no servidor, os popups elegíveis para a página/loja/grupo/data atuais. O JS (`PixlMods_Popup/js/view/popup`) decide, no cliente, qual desses popups mostrar primeiro com base no gatilho e na regra de frequência (cookie/sessionStorage), e reporta eventos (`view`/`close`/`conversion`) via `pixlmodspopup/report/event`.
+O bloco `VoltzProjects\Popup\Block\Frontend\Popup` é injetado no container `content` de todas as páginas (`view/frontend/layout/default.xml`) e filtra, no servidor, os popups elegíveis para a página/loja/grupo/data atuais. O JS (`VoltzProjects_Popup/js/view/popup`) decide, no cliente, qual desses popups mostrar primeiro com base no gatilho e na regra de frequência (cookie/sessionStorage), e reporta eventos (`view`/`close`/`conversion`) via `voltzprojectspopup/report/event`.
 
 ## Configuração
 
-**Stores > Settings > Configuration > General > Popup** (`pixlmods_popup/*`):
+**Stores > Settings > Configuration > General > Popup** (`voltzprojects_popup/*`):
 
 | Campo | Path | Descrição |
 |---|---|---|
-| Enable Popup Module | `pixlmods_popup/general/active` | Liga/desliga a exibição de popups na loja inteira, sem desativar cada popup individualmente |
-| Enable Event Tracking | `pixlmods_popup/tracking/enabled` | Liga/desliga a gravação de eventos (view/close/conversion) usados no relatório |
-| "Once per Day" Cookie Duration (days) | `pixlmods_popup/tracking/day_frequency_days` | Quantos dias o cookie da frequência "Once per Day" dura |
+| Enable Popup Module | `voltzprojects_popup/general/active` | Liga/desliga a exibição de popups na loja inteira, sem desativar cada popup individualmente |
+| Enable Event Tracking | `voltzprojects_popup/tracking/enabled` | Liga/desliga a gravação de eventos (view/close/conversion) usados no relatório |
+| "Once per Day" Cookie Duration (days) | `voltzprojects_popup/tracking/day_frequency_days` | Quantos dias o cookie da frequência "Once per Day" dura |
 
 Todos os campos têm valor padrão (módulo habilitado, tracking habilitado, 1 dia) definido em `etc/config.xml`, então não é necessário configurar nada após a instalação.
 
 ## ACL
 
-- `PixlMods_Popup::popup` — acesso ao CRUD de popups
-- `PixlMods_Popup::report` — acesso ao relatório
-- `PixlMods_Popup::config` — acesso à tela de configuração
+- `VoltzProjects_Popup::popup` — acesso ao CRUD de popups
+- `VoltzProjects_Popup::report` — acesso ao relatório
+- `VoltzProjects_Popup::config` — acesso à tela de configuração
 
 ## Estrutura de dados
 
-- `pixlmods_popup` — configuração de cada popup
-- `pixlmods_popup_event` — log de eventos (view/close/conversion) por popup, usado no relatório
+- `voltzprojects_popup` — configuração de cada popup
+- `voltzprojects_popup_event` — log de eventos (view/close/conversion) por popup, usado no relatório
 
 ## Testes
 
 Testes unitários em `Test/Unit`, rodáveis com o PHPUnit do próprio projeto Magento (não depende de `dev/tests/unit`):
 
 ```bash
-cd app/code/PixlMods/Popup
+cd app/code/VoltzProjects/Popup
 php ../../../../vendor/bin/phpunit -c phpunit.xml.dist
 ```
 

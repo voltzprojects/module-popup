@@ -1,12 +1,12 @@
 <?php
 /**
- * Copyright © Pixl Mods. All rights reserved.
+ * Copyright © Voltz Projects. All rights reserved.
  * See COPYING.txt for license details.
  */
 
 declare(strict_types=1);
 
-namespace PixlMods\Popup\Block\Frontend;
+namespace VoltzProjects\Popup\Block\Frontend;
 
 use Magento\Cms\Model\Template\FilterProvider;
 use Magento\Customer\Model\Session as CustomerSession;
@@ -16,9 +16,9 @@ use Magento\Framework\Registry;
 use Magento\Framework\Serialize\Serializer\Json as JsonSerializer;
 use Magento\Framework\View\Element\Template;
 use Magento\Store\Model\StoreManagerInterface;
-use PixlMods\Popup\Model\Config;
-use PixlMods\Popup\Model\ResourceModel\Popup\CollectionFactory;
-use PixlMods\Popup\Model\Source\FrontendPages;
+use VoltzProjects\Popup\Model\Config;
+use VoltzProjects\Popup\Model\ResourceModel\Popup\CollectionFactory;
+use VoltzProjects\Popup\Model\Source\FrontendPages;
 
 class Popup extends Template
 {

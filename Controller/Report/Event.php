@@ -1,12 +1,12 @@
 <?php
 /**
- * Copyright © Pixl Mods. All rights reserved.
+ * Copyright © Voltz Projects. All rights reserved.
  * See COPYING.txt for license details.
  */
 
 declare(strict_types=1);
 
-namespace PixlMods\Popup\Controller\Report;
+namespace VoltzProjects\Popup\Controller\Report;
 
 use Magento\Framework\App\Action\Action;
 use Magento\Framework\App\Action\Context;
@@ -18,7 +18,7 @@ use Magento\Framework\Controller\Result\JsonFactory;
 use Magento\Framework\App\ResourceConnection;
 use Magento\Customer\Model\SessionFactory as CustomerSessionFactory;
 use Magento\Store\Model\StoreManagerInterface;
-use PixlMods\Popup\Model\Config;
+use VoltzProjects\Popup\Model\Config;
 use Psr\Log\LoggerInterface;
 
 class Event extends Action implements HttpPostActionInterface, CsrfAwareActionInterface
@@ -65,7 +65,7 @@ class Event extends Action implements HttpPostActionInterface, CsrfAwareActionIn
             $connection = $this->resource->getConnection();
 
             $connection->insert(
-                $connection->getTableName('pixlmods_popup_event'),
+                $connection->getTableName('voltzprojects_popup_event'),
                 [
                     'popup_id' => $popupId,
                     'event_type' => $eventType,
